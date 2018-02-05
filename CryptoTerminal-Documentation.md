@@ -1,1 +1,1 @@
-Welcome to the crypto-terminal wiki!
+End-user documentation for the CryptoTerminal app goes here.
